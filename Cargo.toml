@@ -1,0 +1,18 @@
+[package]
+name = "ara532"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 532 Jardinagem — canteiro local de plantas, regas e estações, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara532"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara532"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
